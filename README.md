@@ -1,27 +1,20 @@
-# Personal Website – Aziz El Ouaqid
+# Aziz El Ouaqid | Personal website
 
-Welcome to the codebase for my personal website:  
-🔗 [azizelo.github.io/Personal-Website](https://azizelo.github.io/Personal-Website)
+[Live website](https://azizelo.github.io/Personal-Website/)
 
-This site is built with [Astro](https://astro.build), designed to be fast, minimalist, and fully responsive across devices.
+This site uses static HTML, CSS, SVG and a small amount of native JavaScript. It has no package manager, external runtime, build step, tracking script or database.
 
-## 🌍 Purpose
+## Editing
 
-This site serves as a personal brand hub to:
-- Share thoughts and blog posts on leadership, technology, and social impact
-- Support early-stage founders and technologists
-- Help others through mentorship and real-world insights
-- Showcase ideas and projects at the intersection of tech and purpose
+- `index.html`: homepage and writing index.
+- `styles.css`: shared responsive editorial design, accessibility and motion.
+- `strategy.js`: interactive strategic lenses.
+- `blog/letter-to-aui/index.html`: original essay, copyedited in December 2026. Its original public URL is retained.
 
-## 📦 Tech Stack
+Add future essays as HTML pages under `blog/<slug>/`, retaining the existing article header and stylesheet. Keep published URLs stable and update the homepage writing index. All paths are relative, so a future custom domain does not require restructuring.
 
-- **Framework**: [Astro](https://astro.build)
-- **Styling**: TailwindCSS
-- **Markdown Blog**: Astro Collections
-- **Deployment**: GitHub Pages
+## Hosting
 
-## 🚀 Running Locally
+GitHub Pages serves the `gh-pages` branch directly with Jekyll disabled. The `main` branch is the editable source. Update and test the source, then publish the same static tree to `gh-pages`. No dependency installation or build is required. The previous Astro implementation remains in Git history.
 
-```bash
-npm install
-npm run dev
+For local preview, run `python3 -m http.server 8000` from the repository root.
