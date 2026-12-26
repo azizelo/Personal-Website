@@ -1,100 +1,94 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Aziz El Ouaqid — Technologist. Builder. Advisor.</title><!-- Open Graph / Facebook --><meta property="og:title" content="Aziz El Ouaqid — Technologist. Builder. Advisor."><meta property="og:description" content="Blending deep tech and human insight to support innovation, mentorship, and meaningful impact.."><meta property="og:image" content="/Personal-Website/og-image.png"><meta property="og:url" content="https://azizelo.github.io/personal-site/"><meta property="og:type" content="website"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Aziz El Ouaqid — Technologist. Builder. Advisor."><meta name="twitter:description" content="Blending deep tech and human insight to support innovation, mentorship, and meaningful impact."><meta name="twitter:image" content="/Personal-Website/og-image.png"><link rel="icon" href="/Personal-Website/favicon.ico" type="image/x-icon"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/Personal-Website/_astro/_slug_.QTdiedIc.css"></head> <body class="scroll-smooth snap-y snap-proximity bg-[#FAF7F2] font-sans text-[#2D3142] overflow-x-hidden"> <header id="site-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 px-4 py-3 text-white"> <div class="flex items-center justify-between w-full max-w-7xl mx-auto"> <!-- Logo and Tagline --> <div class="flex items-center gap-4"> <a href="/Personal-Website/#top" class="flex items-center gap-2"> <img src="/Personal-Website/elouaqid-logo.png" alt="Logo" class="h-10 w-auto object-contain"> <div> <h1 class="text-lg sm:text-xl font-bold">Aziz El Ouaqid</h1> <p class="text-xs sm:text-sm opacity-80">Technologist. Builder. Advisor.</p> </div> </a> </div> <!-- Desktop Nav --> <nav class="hidden sm:flex gap-6 text-sm font-medium ml-auto"> <a href="/Personal-Website/#top" class="hover:text-yellow-600 transition">Home</a> <a href="/Personal-Website/#about" class="hover:text-yellow-600 transition">About</a> <a href="/Personal-Website/#founders" class="hover:text-yellow-600 transition">Founders</a> <a href="/Personal-Website/#blog" class="hover:text-yellow-600 transition">Blog</a> <a href="/Personal-Website/#mentoring" class="hover:text-yellow-600 transition">Mentoring</a> </nav> <!-- Mobile Hamburger --> <button id="menu-toggle" class="sm:hidden text-3xl ml-auto focus:outline-none">☰</button> </div> <!-- Mobile Nav Menu --> <div id="mobile-menu" class="sm:hidden hidden flex flex-col gap-4 text-sm font-medium px-4 py-6 mt-2 bg-white/90 backdrop-blur-md text-[#2D3142] shadow-md rounded-lg"> <a href="/Personal-Website/#top" class="block hover:text-yellow-600" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Home</a> <a href="/Personal-Website/#about" class="block hover:text-yellow-600" onclick="document.getElementById('mobile-menu').classList.add('hidden')">About</a> <a href="/Personal-Website/#founders" class="block hover:text-yellow-600" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Founders</a> <a href="/Personal-Website/#blog" class="block hover:text-yellow-600" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Blog</a> <a href="/Personal-Website/#mentoring" class="block hover:text-yellow-600" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Mentoring</a> </div> <script>
-        document.addEventListener('DOMContentLoaded', () => {
-
-            const header = document.getElementById('site-header');
-            const observer = new IntersectionObserver(
-                ([entry]) => {
-                    if (!entry.isIntersecting) {
-                        header.classList.add('backdrop-blur-md', 'bg-white/10');
-                        header.classList.remove('text-white');
-                    } else {
-                        header.classList.remove('backdrop-blur-md', 'bg-white/10');
-                        header.classList.add('text-white');
-                    }
-                },
-                { threshold: 0.1 }
-            );
-
-            const hero = document.getElementById('top');
-            if (hero) observer.observe(hero);
-
-            const toggle = document.getElementById('menu-toggle');
-            const menu = document.getElementById('mobile-menu');
-            toggle?.addEventListener('click', () => {
-                menu.classList.toggle('hidden');
-            });
-        });
-    </script> </header> <main>   <section id="top" class="snap-start relative h-screen overflow-hidden"> <img src="/Personal-Website/moroccantea.webp" alt="Hero Background" class="absolute inset-0 w-full h-full object-cover object-[center_60%] z-0"> <div class="absolute inset-0 bg-black/40 z-10"></div> <div class="relative z-20 w-full h-full flex flex-col justify-end"> <a href="#about" class="mb-6 flex justify-center text-sm text-white/80 hover:text-white animate-bounce z-10">
-▼ About Me
-</a> </div> </section>  <section id="about" class="snap-start relative min-h-screen px-4 py-20 bg-[#FAF7F2] border-t border-[#e4e0db]"> <div class="prose prose-neutral max-w-prose mx-auto space-y-6 text-base sm:text-lg leading-relaxed"> <h2 class="text-2xl sm:text-3xl font-bold text-center mb-6">About Me</h2> <p>
-I’m a builder at heart. Over the past two decades, I’ve had the privilege of working on foundational
-        technologies—
-        from <a href="https://en.wikipedia.org/wiki/Exchange_ActiveSync" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">ActiveSync</a>,
-<a href="https://azure.microsoft.com/en-us/products/ai-services/ai-speech" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">speech recognition</a>,
-        and <a href="https://www.microsoft.com/en-us/windows" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Windows</a> at Microsoft,
-        to <a href="https://www.facebook.com/marketplace/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">Marketplace at Meta</a>,
-        and more recently, <a href="https://www.nightfall.ai/" target="_blank" rel="noopener noreferrer" class="text-blue-600 underline hover:text-blue-800">AI-powered data protection at Nightfall</a>.
-</p> <p>My career has taken me from Morocco to the heart of Silicon Valley, and I’ve learned that the most meaningful
-        progress happens when deep technology meets human empathy. I’m driven by impact—solving problems that matter, at
-        scale.</p> <p>I’ve led product and engineering teams in large companies, currently learning and enjoying the thrills of small
-        startups. I have learned from and collaborated with incredible people along the way. Above
-        all, I consider myself a hands-on builder and a lifelong learner, energized by what’s next and grounded in the
-        belief that big things
-        start small.</p> <p>Whether mentoring, building, or investing, I aim to empower others to lead boldly, build wisely, and never wait
-        for permission to make a difference.</p> </div> <a href="#founders" class="absolute bottom-6 left-0 w-full flex justify-center text-sm text-gray-500 hover:text-[#2D3142] animate-bounce z-10">▼
-      Let's build together</a> </section>  <section id="founders" class="snap-start relative min-h-screen px-4 py-28 bg-white border-t border-[#e4e0db]"> <div class="prose prose-neutral max-w-prose mx-auto space-y-6 text-base sm:text-lg leading-relaxed"> <h2 class="text-2xl sm:text-3xl font-bold text-center mb-6">For Founders & Builders</h2> <p>I love creating innovative solutions to solve the World's most
-        meaningful and complex problems.
-
-        I’m passionate about working with founders and builders who are not afraid to take risks, embrace uncertainty,
-        and challenge the status quo. I believe that the best products are built by teams that are not only technically
-        skilled but also deeply empathetic to their users’ needs.</p> <p>My goal is to help founders and builders navigate the complexities of product development, from ideation to
-        execution. I’m here to share my experience, insights, network, and capital to help you succeed in your journey.
-        I’m particularly interested in working with early-stage startups that are focused on building products that have
-        a positive impact on society at large, Morocco and Africa in particular.</p> <p>If this resonates with you, let's connect.</p> </div> <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-10 px-4"> <a href="https://www.linkedin.com/in/elouaqid/" target="_blank" rel="noopener noreferrer" class="px-6 py-2 text-sm border border-yellow-600 text-yellow-600 rounded-full hover:bg-yellow-600 hover:text-white transition-transform hover:scale-105 duration-200 ease-in-out text-center w-full sm:w-auto">Let’s
-        connect on LinkedIn</a> <a href="#" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/azizelo/30min'}); } else { alert('Calendly is still loading, please try again.'); } return false;" class="px-6 py-2 text-sm border border-yellow-600 text-yellow-600 rounded-full hover:bg-yellow-600 hover:text-white transition-transform hover:scale-105 duration-200 ease-in-out text-center w-full sm:w-auto">Schedule
-        a 1:1 chat</a> </div> <a href="#blog" class="absolute bottom-6 left-0 w-full flex justify-center text-sm text-gray-500 hover:text-[#2D3142] animate-bounce z-10">▼
-      Reflections</a> </section>  <section id="blog" class="snap-start relative min-h-screen px-4 py-28 bg-[#FAF7F2] border-t border-[#e4e0db]"> <div class="prose prose-neutral max-w-prose mx-auto space-y-6 text-base sm:text-lg leading-relaxed text-center"> <h2 class="text-2xl sm:text-3xl font-bold text-center mb-6">Ideas & Insights</h2> <div class="space-y-4"> <p>I started writing publicly to reflect on the journey that
-          shaped me — from Morocco to Microsoft, from engineering to leadership, and from quietly building to mentoring
-          and giving back.</p> <p>This blog isn’t about being an expert. It’s about being real. I believe that sharing our stories — especially
-          the messy, in-between parts — helps others feel less alone, and reminds us that growth isn’t linear.</p> <p>Whether you're an aspiring engineer, a founder figuring things out, or simply someone who’s ever felt like
-          they
-          didn’t quite belong, I hope you’ll find something here that resonates.</p> <p>My only goal is to contribute with intention. And if even one post helps someone take their next step with
-          confidence, then it’s already worth it.</p> </div> <div style="width:100%;max-width:480px;margin:auto;"> <a href="https://azizelo.substack.com/subscribe">Subscribe to get new posts by email.</a> </div> <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-2 text-left pt-8"> <a href="/Personal-Website/blog/letter-to-aui" class="border rounded-lg p-6 bg-white shadow-sm hover:shadow-md transition-all block text-left"> <h3 class="font-semibold text-lg mb-2">You&#39;re World Class!</h3> <p class="text-sm text-gray-600">To AUI students, recent grads and future Moroccan builders. Reflecting on belonging, ambition, and the journey from Morocco to the world.</p> </a> </div> </div> <a href="#mentoring" class="absolute bottom-6 left-0 w-full flex justify-center text-sm text-gray-500 hover:text-[#2D3142] animate-bounce z-10">▼
-      Let's Connect</a> </section>  <section id="mentoring" class="snap-start relative min-h-screen px-4 py-28 bg-white border-t border-[#e4e0db]"> <div class="prose prose-neutral max-w-prose mx-auto space-y-6 text-base sm:text-lg leading-relaxed"> <h2 class="text-2xl sm:text-3xl font-bold text-center mb-6">Let’s Connect</h2> <p>
-I believe that sometimes, all it takes is a quick conversation to unlock a fresh perspective, open a door, or
-        give someone the confidence to keep going. I’ve been lucky to learn from people who generously shared their time
-        and insights — and I’d love to do the same.
-</p> <p>
-Whether you're exploring your next step, building something new, or just curious about how things work, I'm here
-        for it. If my experience navigating tech, startups, or making an impact resonates with where you’re headed,
-        don’t hesitate to reach out.
-</p> <p>
-No pressure. No ego. Just a conversation with someone who’s been in your shoes and wants to help where it makes
-        sense.
-</p> </div> <!-- CTA Buttons --> <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mt-10 px-4"> <a href="https://www.linkedin.com/in/elouaqid/" target="_blank" rel="noopener noreferrer" class="px-6 py-2 text-sm border border-yellow-600 text-yellow-600 rounded-full hover:bg-yellow-600 hover:text-white transition-transform hover:scale-105 duration-200 ease-in-out text-center w-full sm:w-auto">
-Reach out on LinkedIn
-</a> <a href="#" onclick="if (window.Calendly) { Calendly.initPopupWidget({url: 'https://calendly.com/azizelo/30min'}); } else { alert('Calendly is still loading, please try again.'); } return false;" class="px-6 py-2 text-sm border border-yellow-600 text-yellow-600 rounded-full hover:bg-yellow-600 hover:text-white transition-transform hover:scale-105 duration-200 ease-in-out text-center w-full sm:w-auto">Set
-        up a time to talk
-</a> </div> </section>  </main> <footer class="w-full text-center text-sm text-gray-500 py-6 bg-transparent">
-© 2025 El Ouaqid. All rights reserved.
-</footer> <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const sections = document.querySelectorAll('section[id]');
-      const navLinks = document.querySelectorAll('nav a[href^="#"]');
-
-      const observer = new IntersectionObserver(
-        entries => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              navLinks.forEach(link => {
-                link.classList.toggle('text-yellow-600', link.getAttribute('href') === `#${entry.target.id}`);
-              });
-            }
-          });
-        },
-        { threshold: 0.5 }
-      );
-
-      sections.forEach(section => observer.observe(section));
-    });
-  </script> <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"> <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script> </body> </html>
+<!doctype html>
+<html lang="en" data-palette="navy">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aziz El Ouaqid | AI, strategy and human opportunity</title>
+<meta name="description" content="Aziz El Ouaqid explores the strategic choices that turn AI capability into real value for organizations and societies.">
+<link rel="canonical" href="https://azizelo.github.io/Personal-Website/">
+<meta property="og:title" content="Aziz El Ouaqid | AI, strategy and human opportunity">
+<meta property="og:description" content="Practical perspectives on AI strategy, trust and access, from a technology leader and co-founder of Saylek.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://azizelo.github.io/Personal-Website/">
+<meta property="og:image" content="https://azizelo.github.io/Personal-Website/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="elouaqid-logo.png"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="frame header-inner">
+<a class="brand" href="#top" aria-label="Aziz El Ouaqid home"><span class="brand-mark"><img src="elouaqid-logo.png" alt=""></span><span>Aziz El Ouaqid</span></a>
+<nav aria-label="Main navigation"><a href="#writing">Writing</a><a href="#work">Perspective</a><a href="#about">About</a><a href="#advisory" class="nav-contact">Connect</a></nav>
+</div></header>
+<main id="main">
+<section class="hero frame" id="top">
+<div class="hero-copy">
+<div class="eyebrow">Technology · Strategy · Human opportunity</div>
+<h1>Better decisions<br>in the AI era<span class="punct">.</span></h1>
+<p class="lead">AI is expanding what people and organizations can do. The choices we make now will determine who benefits.</p>
+<p class="intro">I’m Aziz El Ouaqid, a technology leader and co-founder of Saylek. I write about AI strategy, trust, and access, drawing on a career building technology and a perspective shaped by Morocco and the United States.</p>
+<div class="actions"><a class="button primary" href="#writing">Explore my writing</a><a class="button secondary" href="#advisory">Start a conversation</a></div>
+</div>
+<aside class="feature" aria-label="Featured essay series">
+<svg class="feature-pattern" viewBox="0 0 420 510" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><pattern id="tile" width="77" height="77" patternUnits="userSpaceOnUse"><path d="M38.5 0 77 38.5 38.5 77 0 38.5Z M38.5 14 63 38.5 38.5 63 14 38.5Z" fill="none" stroke="#c0a36c" stroke-width="0.7" opacity=".27"/><circle cx="38.5" cy="38.5" r="7.5" fill="none" stroke="#c0a36c" opacity=".2"/></pattern></defs>
+<path fill="url(#tile)" d="M0 0h420v510H0z"/>
+<g class="cover-motion" fill="none" stroke="var(--panel-accent)" stroke-width="1.15"><path class="cover-trace" d="M128 510C155 391 218 318 310 350S391 272 420 208"/><path class="cover-trace delayed" d="M228 510C239 421 315 409 310 350S277 239 420 182"/><circle cx="310" cy="350" r="3" fill="var(--panel-accent)" stroke="none"/></g>
+<circle cx="310" cy="350" r="178" stroke="#c6a66d" fill="none" opacity=".40"/><circle cx="310" cy="350" r="153" stroke="#c6a66d" fill="none" opacity=".22"/><circle cx="310" cy="350" r="126" stroke="#c6a66d" fill="none" opacity=".2"/><path d="M0 350H420M310 0V510" stroke="#d5b578" opacity=".13" fill="none"/>
+</svg>
+<div class="feature-inner"><span class="feature-label">An essay series in development</span><div class="feature-title">In the Age<br>of Abundance</div><p>Access, capability and the choices that shape a more equitable AI future.</p><a href="#series" class="feature-link">Explore the series</a><span class="book-author">AZIZ EL OUAQID</span></div>
+</aside>
+</section>
+<section class="credentials"><div class="frame credentials-inner"><span class="small-label">Experience across</span><span>Microsoft</span><span>Meta</span><span>Nightfall AI</span><span class="saylek-word">Saylek</span><p>25+ years in technology</p></div></section>
+<section class="frame section" id="writing"><span id="blog" class="anchor-alias"></span>
+<div class="section-heading"><div><span class="eyebrow">Ideas that inform decisions</span><h2>Writing &amp; perspectives</h2></div><a class="text-link" href="https://www.linkedin.com/in/elouaqid/" target="_blank" rel="noopener noreferrer">Follow on LinkedIn</a></div>
+<div class="writing-layout">
+<article class="published"><div class="published-top"><span class="tag">Published · Enterprise AI</span><span>July 2025</span></div><h3><a href="https://www.nightfall.ai/blog/how-llms-are-changing-dlp-and-why-thats-a-good-thing" target="_blank" rel="noopener noreferrer">How LLMs are changing data loss prevention</a></h3><p>Why context-aware detection changes the tradeoffs between data security and the way people work.</p><a class="text-link" href="https://www.nightfall.ai/blog/how-llms-are-changing-dlp-and-why-thats-a-good-thing" target="_blank" rel="noopener noreferrer">Read the article at Nightfall AI</a></article>
+<article class="published"><div class="published-top"><span class="tag">Published · Personal essay</span><span>April 2025</span></div><h3><a href="blog/letter-to-aui/">You're World Class!</a></h3><p>A letter to Moroccan students and future builders on belonging, ambition, and the foundations of a career in technology.</p><a class="text-link" href="blog/letter-to-aui/">Read the essay</a></article>
+</div>
+<div class="series" id="series">
+<div class="series-intro"><span class="eyebrow">The next body of work</span><h3>In the Age of Abundance</h3><p>What does abundance mean when AI access, resources and expertise are distributed so unevenly? The planned series explores decisions for businesses, institutions and emerging economies, with Morocco as a recurring lens.</p><span class="status-label">Planned essays · not yet published</span></div>
+<div class="essay-list">
+<div><span class="essay-topic">ACCESS &amp; CAPABILITY</span><h4>Access is not capability</h4><p>Why providing AI tools alone is not enough to create lasting value.</p></div>
+<div><span class="essay-topic">ENTERPRISE LEADERSHIP</span><h4>What boards should ask about AI</h4><p>The questions that separate useful investment from enthusiasm.</p></div>
+<div><span class="essay-topic">NATIONAL STRATEGY</span><h4>A practical AI strategy for Morocco</h4><p>Where to build, where to buy and where collaboration can create leverage.</p></div>
+</div>
+</div>
+</section>
+<section class="decision-section" id="decision-lens"><div class="frame section">
+<div class="section-heading decision-heading"><div><span class="eyebrow">An interactive perspective</span><h2>Technology alone is not the outcome.</h2></div><p>Good AI strategy starts by finding what stands between a capable model and a useful result.</p></div>
+<div class="decision-grid">
+<div class="decision-diagram" data-lens="access">
+<svg viewBox="0 0 560 320" role="img" aria-labelledby="decision-title decision-desc">
+<title id="decision-title">Three lenses on turning AI capability into real-world value</title><desc id="decision-desc">Access, expertise and governance shape the ability to turn intelligence into useful outcomes. Select a lens to highlight a path.</desc>
+<defs><pattern id="small-grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="currentColor" opacity=".11"/></pattern></defs>
+<rect x="0" y="0" width="560" height="320" fill="url(#small-grid)"/>
+<g fill="none" class="decision-routes">
+<path class="route access" d="M119 160C168 160 154 74 218 74H336C400 74 387 160 440 160" pathLength="100"/>
+<path class="route expertise" d="M119 160H440" pathLength="100"/>
+<path class="route governance" d="M119 160C168 160 154 246 218 246H336C400 246 387 160 440 160" pathLength="100"/>
+<path class="route-flow access" d="M119 160C168 160 154 74 218 74H336C400 74 387 160 440 160" pathLength="100"/>
+<path class="route-flow expertise" d="M119 160H440" pathLength="100"/>
+<path class="route-flow governance" d="M119 160C168 160 154 246 218 246H336C400 246 387 160 440 160" pathLength="100"/>
+</g>
+<g class="diagram-terminal"><rect x="13" y="120" width="106" height="80" rx="3"/><text x="66" y="154" text-anchor="middle">AI</text><text x="66" y="177" text-anchor="middle" class="terminal-sub">capability</text></g>
+<g class="diagram-terminal"><rect x="440" y="120" width="107" height="80" rx="3"/><text x="493.5" y="154" text-anchor="middle">Real-world</text><text x="493.5" y="177" text-anchor="middle" class="terminal-sub">value</text></g>
+<g class="gate access"><rect x="218" y="51" width="118" height="46" rx="3"/><text x="277" y="79" text-anchor="middle">Access</text></g>
+<g class="gate expertise"><rect x="218" y="137" width="118" height="46" rx="3"/><text x="277" y="165" text-anchor="middle">Expertise</text></g>
+<g class="gate governance"><rect x="218" y="223" width="118" height="46" rx="3"/><text x="277" y="251" text-anchor="middle">Governance</text></g>
+</svg><div class="diagram-caption">Conceptual framework · not measured data</div></div>
+<div class="decision-copy"><div class="lens-controls" role="group" aria-label="Choose a strategic lens"><button type="button" data-lens="access" aria-pressed="true">Access</button><button type="button" data-lens="expertise" aria-pressed="false">Expertise</button><button type="button" data-lens="governance" aria-pressed="false">Governance</button></div>
+<div class="lens-readout" aria-live="polite"><span class="lens-label">The access question</span><h3>Can the people who need AI actually use it?</h3><p>Consider the cost, compute, connectivity and language barriers before investing in a more powerful model.</p><div class="lens-implication"><span>Decision to make</span><strong>Build, buy or share the capacity?</strong></div></div>
+</div></div></div></section>
+<section class="perspective" id="work"><div class="frame section">
+<div class="section-heading"><div><span class="eyebrow">Areas of focus</span><h2>From technical possibility<br>to strategic choices.</h2></div><p>Three perspectives that connect my writing, operating experience and conversations with leaders.</p></div>
+<div class="focus-grid">
+<article><div class="focus-symbol" aria-hidden="true"><svg viewBox="0 0 56 56"><path d="M8 43 27 12l21 31M16 43h24M27 12v20" stroke="currentColor" fill="none" stroke-width="2"/><circle cx="27" cy="12" r="4" fill="currentColor"/></svg></div><h3>AI strategy &amp; value</h3><p>Where AI earns its place in a workflow; what to measure before scaling; which capabilities to build, buy or share.</p></article>
+<article><div class="focus-symbol" aria-hidden="true"><svg viewBox="0 0 56 56"><rect x="9" y="9" width="38" height="38" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m17 28 8 8 14-17" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><h3>Trust &amp; governance</h3><p>How leaders can manage risk, protect data and make accountability part of the design, without slowing meaningful adoption.</p></article>
+<article><div class="focus-symbol" aria-hidden="true"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="21" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="28" cy="28" rx="10" ry="21" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 28h42M10 18h36M10 38h36" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></div><h3>AI opportunity &amp; access</h3><p>How communities and countries can turn existing skills, infrastructure and open technology into broader opportunity.</p></article>
+</div></div></section>
+<section class="frame section about" id="about">
+<div class="about-image"><img src="moroccantea.webp" alt="Moroccan tea and traditional tilework, a visual from Aziz’s original personal website"><div class="image-caption">A connection to Morocco, carried forward.</div></div>
+<div class="about-copy"><span class="eyebrow">A builder's perspective</span><h2>Grounded in technology.<br>Connected to people.</h2><p>I grew up in Morocco and have spent my career in technology in the United States, from building foundational software to leading product and engineering teams.</p><p>At Microsoft, my work spanned Windows platforms and speech recognition. At Meta, I worked on Marketplace. At Nightfall AI, I led product and engineering work in AI-powered data protection.</p><p>Today, I’m building <a href="https://saylek.com/" target="_blank" rel="noopener noreferrer">Saylek</a>, the company I co-founded to make AI compute more accessible by helping people share models running on computers they already own. It is one practical expression of a much broader question: how can we make the opportunities of AI available to more people?</p><a class="text-link" href="https://www.linkedin.com/in/elouaqid/" target="_blank" rel="noopener noreferrer">Professional background on LinkedIn</a></div>
+</section>
+<section class="contact" id="advisory"><span id="founders" class="anchor-alias"></span><span id="mentoring" class="anchor-alias"></span><div class="frame contact-layout"><div><span class="eyebrow">For boards, executives and institutions</span><h2>Let's talk about<br>the decision in front of you.</h2><p>I'm interested in conversations where technical insight can help shape strategy, guide investment, or bring clarity to a complex AI initiative. I welcome advisory, speaking and collaboration inquiries.</p><a class="button light" href="https://www.linkedin.com/in/elouaqid/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div><div class="contact-topics"><div><h3>Board &amp; leadership conversations</h3><p>AI readiness, governance, investment priorities and execution.</p></div><div><h3>Morocco &amp; institutional strategy</h3><p>AI capability, digital sovereignty and education.</p></div><div><h3>Speaking &amp; working sessions</h3><p>Practical perspectives for technical and nontechnical audiences.</p></div></div></div></section>
+</main>
+<footer class="frame footer"><a class="brand" href="#top"><span class="brand-mark"><img src="elouaqid-logo.png" alt=""></span><span>Aziz El Ouaqid</span></a><span>Seattle · Morocco</span><span>© 2026 Aziz El Ouaqid</span></footer>
+<script defer src="strategy.js"></script></body></html>
